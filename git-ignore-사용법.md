@@ -1,5 +1,3 @@
-# GITIGNORE
-
 1. `.gitignore`파일은 txt 파일이 아니고, code 에디터를 통해 제작 해야 한다.
 
 2. 항상 최상위 디렉토리에 존재
