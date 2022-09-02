@@ -1,1 +1,3 @@
-Welcome to the mw_bot wiki!
+1. typora 활용하여 먼저 작성 후 여기에 복붙
+2. 머웅봇 민감한 코드들 항상 ```.gitignore``` 통해서 제거 하고 올릴것
+3. 새로운 기능 생기면 wiki 작성
